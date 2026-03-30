@@ -7,7 +7,7 @@ class Sh2ebElfGcc < Formula
   on_macos do
     on_arm do
       url "https://github.com/jfsantos/saturn-sh2-toolchain/releases/download/v14.2.0/sh2eb-elf-toolchain-v14.2.0-arm64-apple-darwin.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_ARM64_MACOS"
+      sha256 "8c60dc241d66925cfb37b5dcf65aa618cf0b849aa48d0113a81c871f2ed838c5"
     end
 
     on_intel do
